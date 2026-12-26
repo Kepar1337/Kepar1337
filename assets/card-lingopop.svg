@@ -33,7 +33,7 @@
   <rect x="0.5" y="0.5" width="599" height="299" rx="18" fill="none" stroke="#2c2347"/>
   <g class="in" style="animation-delay:.1s">
     <text x="32" y="44" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, Menlo, 'Courier New', monospace" font-size="13" letter-spacing="2" fill="#b9a6ff">TELEGRAM MINI APP · EDTECH</text>
-    <rect x="494" y="24" width="82" height="24" rx="12" fill="#ffffff" fill-opacity="0.06" stroke="#2c2347"/><circle cx="507" cy="36" r="4" fill="#4ade80"><animate attributeName="opacity" values="1;.3;1" dur="2s" repeatCount="indefinite"/></circle><text x="517" y="40.5" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, Menlo, 'Courier New', monospace" font-size="12.5" fill="#a79fc6">building</text>
+    <rect x="480" y="24" width="96" height="24" rx="12" fill="#ffffff" fill-opacity="0.06" stroke="#2c2347"/><circle cx="493" cy="36" r="4" fill="#4ade80"><animate attributeName="opacity" values="1;.3;1" dur="2s" repeatCount="indefinite"/></circle><text x="503" y="40.5" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, Menlo, 'Courier New', monospace" font-size="12.5" fill="#a79fc6">building</text>
     <text x="32" y="90" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="34" font-weight="800" letter-spacing="-.5" fill="#f4f1ff">LingoPop</text>
     <text x="32" y="116" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="16" fill="#a79fc6">Learn English inside Telegram</text>
   </g>
